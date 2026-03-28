@@ -1,0 +1,69 @@
+@layer tokens {
+  :root {
+    color-scheme: dark;
+
+    --font-family-base: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+    --color-bg: #08111f;
+    --color-bg-soft: #0d1728;
+    --color-surface: rgba(12, 24, 43, 0.82);
+    --color-surface-strong: rgba(10, 19, 34, 0.94);
+    --color-surface-muted: rgba(255, 255, 255, 0.05);
+    --color-surface-line: rgba(148, 163, 184, 0.16);
+    --color-text: #e5eefc;
+    --color-text-muted: #9fb0ca;
+    --color-text-soft: #7f90a9;
+    --color-heading: #f8fbff;
+    --color-white: #ffffff;
+    --color-primary: #4fd1ff;
+    --color-primary-strong: #1ca3ff;
+    --color-primary-soft: rgba(79, 209, 255, 0.14);
+    --color-primary-glow: rgba(79, 209, 255, 0.32);
+    --color-secondary: #7c3aed;
+    --color-success: #22c55e;
+    --color-warning: #f59e0b;
+    --color-danger: #fb7185;
+
+    --gradient-main: linear-gradient(135deg, #54d3ff 0%, #2fa8ff 35%, #7c3aed 100%);
+    --gradient-dark: linear-gradient(180deg, rgba(10, 19, 34, 0.9) 0%, rgba(8, 17, 31, 0.98) 100%);
+    --gradient-card: linear-gradient(180deg, rgba(255, 255, 255, 0.09) 0%, rgba(255, 255, 255, 0.02) 100%);
+
+    --shadow-sm: 0 10px 30px rgba(3, 10, 24, 0.16);
+    --shadow-md: 0 18px 50px rgba(3, 10, 24, 0.26);
+    --shadow-lg: 0 24px 70px rgba(3, 10, 24, 0.38);
+    --shadow-glow: 0 0 0 1px rgba(79, 209, 255, 0.08), 0 18px 55px rgba(28, 163, 255, 0.2);
+
+    --radius-xs: 0.75rem;
+    --radius-sm: 1rem;
+    --radius-md: 1.25rem;
+    --radius-lg: 1.5rem;
+    --radius-xl: 1.75rem;
+    --radius-2xl: 2rem;
+    --radius-pill: 999px;
+
+    --container-width: min(1200px, calc(100% - 2rem));
+    --header-height: 5.5rem;
+
+    --space-2xs: clamp(0.35rem, 0.28rem + 0.18vw, 0.5rem);
+    --space-xs: clamp(0.55rem, 0.45rem + 0.28vw, 0.75rem);
+    --space-sm: clamp(0.85rem, 0.72rem + 0.35vw, 1rem);
+    --space-md: clamp(1rem, 0.88rem + 0.55vw, 1.35rem);
+    --space-lg: clamp(1.35rem, 1.05rem + 0.9vw, 1.9rem);
+    --space-xl: clamp(1.8rem, 1.35rem + 1.2vw, 2.6rem);
+    --space-2xl: clamp(2.4rem, 1.8rem + 1.8vw, 3.8rem);
+    --space-3xl: clamp(3.5rem, 2.7rem + 2.6vw, 5.8rem);
+    --space-4xl: clamp(4.8rem, 3.6rem + 4vw, 8rem);
+
+    --text-xs: clamp(0.75rem, 0.72rem + 0.12vw, 0.82rem);
+    --text-sm: clamp(0.88rem, 0.84rem + 0.15vw, 0.95rem);
+    --text-base: clamp(1rem, 0.95rem + 0.22vw, 1.08rem);
+    --text-md: clamp(1.05rem, 1rem + 0.35vw, 1.2rem);
+    --text-lg: clamp(1.15rem, 1.05rem + 0.55vw, 1.4rem);
+    --text-xl: clamp(1.4rem, 1.2rem + 0.9vw, 1.85rem);
+    --text-2xl: clamp(1.8rem, 1.45rem + 1.45vw, 2.6rem);
+    --text-3xl: clamp(2.3rem, 1.8rem + 2.8vw, 4.35rem);
+
+    --transition-base: 220ms ease;
+    --transition-slow: 420ms cubic-bezier(0.2, 0.9, 0.2, 1);
+  }
+}

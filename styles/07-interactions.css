@@ -1,0 +1,152 @@
+@layer interactions {
+  body.is-menu-open {
+    overflow: hidden;
+  }
+
+  .burger span {
+    transition: transform var(--transition-base), opacity var(--transition-base), background-color var(--transition-base);
+    transform-origin: center;
+  }
+
+  .burger.is-active span:nth-child(1) {
+    transform: translateY(6px) rotate(45deg);
+  }
+
+  .burger.is-active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .burger.is-active span:nth-child(3) {
+    transform: translateY(-6px) rotate(-45deg);
+  }
+
+  .nav a.is-current {
+    color: var(--color-heading);
+    background: rgba(79, 209, 255, 0.1);
+    box-shadow: inset 0 0 0 1px rgba(79, 209, 255, 0.16);
+  }
+
+  .price-card,
+  .catalog-card,
+  .review-card,
+  .grid-message {
+    display: grid;
+    align-content: start;
+    gap: 1rem;
+    min-height: 100%;
+  }
+
+  .card-top {
+    display: grid;
+    gap: 0.9rem;
+  }
+
+  .card-badges,
+  .catalog-card__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+  }
+
+  .catalog-card__tags .hero-chip {
+    padding: 0.55rem 0.8rem;
+    font-size: var(--text-xs);
+  }
+
+  .card-list {
+    display: grid;
+    gap: 0.65rem;
+  }
+
+  .card-price-line {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: auto;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .card-price-line span {
+    display: block;
+    color: var(--color-text-soft);
+    font-size: var(--text-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  .card-price-line strong {
+    display: block;
+    margin-top: 0.35rem;
+    color: var(--color-heading);
+    font-size: clamp(1.35rem, 1.1rem + 0.8vw, 2rem);
+    letter-spacing: -0.04em;
+  }
+
+  .review-card__head {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+  }
+
+  .review-card__avatar {
+    display: grid;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 1rem;
+    background: linear-gradient(135deg, rgba(79, 209, 255, 0.22), rgba(124, 58, 237, 0.22));
+    border: 1px solid rgba(79, 209, 255, 0.18);
+    color: var(--color-heading);
+    font-weight: 800;
+  }
+
+  .review-card__head p {
+    font-size: var(--text-sm);
+  }
+
+  .review-card__stars {
+    display: flex;
+    gap: 0.4rem;
+    color: #ffd166;
+  }
+
+  .review-card__text {
+    font-size: var(--text-md);
+  }
+
+  .grid-message {
+    grid-column: 1 / -1;
+  }
+
+  .toast {
+    transition: transform var(--transition-slow), opacity var(--transition-base);
+  }
+
+  .toast.is-visible {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+  }
+
+  @media (max-width: 1160px) {
+    body.is-menu-open {
+      overflow: hidden;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .card-price-line,
+    .review-card__head,
+    .catalog-card__tags,
+    .card-badges {
+      align-items: stretch;
+      flex-direction: column;
+    }
+
+    .card-price-line .btn {
+      width: 100%;
+    }
+  }
+}

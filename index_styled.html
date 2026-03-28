@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Климатек — Кондиционеры с подбором и установкой под ключ</title>
+  <meta
+    name="description"
+    content="Климатек — подбор, продажа и установка кондиционеров под ключ для квартиры, дома и офиса. Бесплатный выезд инженера, понятная смета и аккуратный монтаж."
+  />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/modern-normalize@3.0.1/modern-normalize.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+
+  <div class="page-noise" aria-hidden="true"></div>
+  <div class="progress-line" id="progress-line" aria-hidden="true"></div>
+
+  <div class="site-shell">
+    <header class="header" id="top">
+      <div class="container header__inner">
+        <a href="#top" class="logo" aria-label="Климатек — на главную">
+          <span class="logo__icon" aria-hidden="true"><i class="fa-regular fa-snowflake"></i></span>
+          <span>
+            <span class="logo__text">Климатек</span>
+            <span class="logo__subtext">кондиционеры и монтаж под ключ</span>
+          </span>
+        </a>
+
+        <button
+          class="burger"
+          type="button"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav" id="site-nav" aria-label="Основная навигация">
+          <a href="#benefits">Преимущества</a>
+          <a href="#process">Этапы работы</a>
+          <a href="#install">Монтаж</a>
+          <a href="#catalog">Каталог</a>
+          <a href="#reviews">Отзывы</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Контакты</a>
+        </nav>
+
+        <div class="header__actions">
+          <a class="header__phone" href="tel:+79000000000" aria-label="Позвонить в Климатек">
+            +7 (900) 000-00-00
+          </a>
+          <a href="#lead-form" class="btn btn--sm btn--primary">Оставить заявку</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section" aria-labelledby="hero-title">
+        <div class="hero__bg" aria-hidden="true">
+          <span class="hero-orb hero-orb--one"></span>
+          <span class="hero-orb hero-orb--two"></span>
+          <span class="hero-orb hero-orb--three"></span>
+          <span class="hero-grid-lines"></span>
+        </div>
+
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <div class="hero__topline" data-aos="fade-up">
+              <span class="hero__badge"><i class="fa-solid fa-bolt"></i> Подбор и монтаж за 1 день</span>
+              <span class="hero__status"><i class="fa-solid fa-circle-check"></i> Бесплатный выезд инженера</span>
+            </div>
+
+            <p class="hero__eyebrow" data-aos="fade-up" data-aos-delay="50">Для квартиры, дома, магазина и офиса</p>
+
+            <h1 class="hero__title" id="hero-title" data-aos="fade-up" data-aos-delay="80">
+              Кондиционеры <span>под ключ</span> —
+              аккуратный монтаж, понятная цена и подбор без переплат
+            </h1>
+
+            <p class="hero__text hero__text--lead" data-aos="fade-up" data-aos-delay="120">
+              Подбираем сплит-системы под площадь, освещённость, этаж и сценарий использования.
+              Привозим оборудование, выполняем чистый монтаж, вакуумирование, запуск и остаёмся
+              на связи после установки.
+            </p>
+
+            <div class="hero__quickline" data-aos="fade-up" data-aos-delay="170">
+              <div class="hero-chip"><i class="fa-solid fa-tag"></i><span>Монтаж от <strong>12 900 ₽</strong></span></div>
+              <div class="hero-chip"><i class="fa-solid fa-snowflake"></i><span>Сплит-системы от <strong>34 900 ₽</strong></span></div>
+              <div class="hero-chip"><i class="fa-solid fa-shield-heart"></i><span>Гарантия до 24 месяцев</span></div>
+            </div>
+
+            <div class="hero__actions" data-aos="fade-up" data-aos-delay="210">
+              <a href="#lead-form" class="btn btn--primary">Рассчитать стоимость</a>
+              <a href="#catalog" class="btn btn--secondary">Смотреть каталог</a>
+            </div>
+
+            <div class="hero__meta" data-aos="fade-up" data-aos-delay="260">
+              <a class="hero-call" href="tel:+79000000000"><i class="fa-solid fa-phone-volume"></i> +7 (900) 000-00-00</a>
+              <span class="hero-note"><i class="fa-solid fa-comment-dots"></i> Отвечаем в Telegram и WhatsApp</span>
+            </div>
+
+            <div class="hero__mini-stats" data-aos="fade-up" data-aos-delay="320" aria-label="Ключевые показатели компании">
+              <div class="mini-stat-card">
+                <strong data-counter="7">0</strong>
+                <span>лет опыта</span>
+              </div>
+              <div class="mini-stat-card">
+                <strong data-counter="1200">0</strong>
+                <span>монтажей выполнено</span>
+              </div>
+              <div class="mini-stat-card">
+                <strong data-counter="98">0</strong>
+                <span>% клиентов по рекомендации</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="hero__visual" data-aos="fade-left" data-aos-delay="160" aria-label="Быстрый расчёт">
+            <div class="hero-panel tilt-card">
+              <div class="hero-panel__top">
+                <span class="pill"><i class="fa-solid fa-sparkles"></i> smart подбор</span>
+                <span class="pill pill--dark"><i class="fa-solid fa-fire"></i> популярный запрос</span>
+              </div>
+
+              <h2>Подберём кондиционер под ваше помещение и бюджет</h2>
+              <p>
+                Оставьте заявку — предложим 2–3 адекватных варианта, покажем ориентир по монтажу
+                и подскажем, где можно сэкономить без потери качества.
+              </p>
+
+              <div class="hero-panel__list">
+                <div>
+                  <i class="fa-solid fa-ruler-combined"></i>
+                  <span>Считаем по площади, солнцу, этажу и длине трассы</span>
+                </div>
+                <div>
+                  <i class="fa-solid fa-wallet"></i>
+                  <span>Сразу показываем реальную вилку по цене</span>
+                </div>
+                <div>
+                  <i class="fa-solid fa-wand-magic-sparkles"></i>
+                  <span>Предлагаем тихие и визуально аккуратные модели</span>
+                </div>
+              </div>
+
+              <div class="hero-panel__price">
+                <div>
+                  <span>Базовый монтаж</span>
+                  <strong>12 900 ₽</strong>
+                </div>
+                <a href="#install" class="btn btn--primary btn--sm">Смотреть прайс</a>
+              </div>
+            </div>
+
+            <div class="hero-floating-cards" aria-hidden="true">
+              <article class="floating-card floating-card--one">
+                <span>Тихие модели</span>
+                <strong>от 19 дБ</strong>
+              </article>
+              <article class="floating-card floating-card--two">
+                <span>Выезд инженера</span>
+                <strong>сегодня</strong>
+              </article>
+            </div>
+          </aside>
+        </div>
+
+        <div class="container hero__bottom">
+          <div class="hero__usp" data-aos="fade-up">
+            <article class="hero-usp-card">
+              <i class="fa-solid fa-shield"></i>
+              <div>
+                <strong>Договор и гарантия</strong>
+                <span>Фиксируем сроки, объём и стоимость работ до начала монтажа.</span>
+              </div>
+            </article>
+            <article class="hero-usp-card">
+              <i class="fa-solid fa-soap"></i>
+              <div>
+                <strong>Чистая установка</strong>
+                <span>Защищаем мебель, работаем аккуратно и убираем после монтажа.</span>
+              </div>
+            </article>
+            <article class="hero-usp-card">
+              <i class="fa-solid fa-layer-group"></i>
+              <div>
+                <strong>Подбор без перегруза</strong>
+                <span>Объясняем простыми словами, что действительно нужно вашему помещению.</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="trust-line" data-aos="fade-up" data-aos-delay="100">
+            <span>Работаем с брендами:</span>
+            <div class="trust-line__items" aria-label="Бренды кондиционеров">
+              <span>Daikin</span>
+              <span>Mitsubishi Electric</span>
+              <span>Haier</span>
+              <span>Hisense</span>
+              <span>Gree</span>
+              <span>Toshiba</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section benefits" id="benefits" aria-labelledby="benefits-title">
+        <div class="container">
+          <div class="section-head" data-aos="fade-up">
+            <span class="section-kicker">Почему выбирают нас</span>
+            <h2 id="benefits-title">Не просто установка, а сервис с понятной логикой и современным подходом</h2>
+            <p>Страница выстроена так, чтобы клиент быстро понял выгоды, стоимость, этапы работы и следующий шаг.</p>
+          </div>
+
+          <div class="benefits__grid">
+            <article class="feature-card tilt-card" data-aos="fade-up">
+              <div class="feature-card__icon"><i class="fa-solid fa-house"></i></div>
+              <h3>Подбор под конкретную комнату</h3>
+              <p>Учитываем площадь, остекление, этаж, сторону света и реальную нагрузку на охлаждение.</p>
+            </article>
+
+            <article class="feature-card tilt-card" data-aos="fade-up" data-aos-delay="80">
+              <div class="feature-card__icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+              <h3>Монтаж под ключ</h3>
+              <p>От трассы и кронштейнов до вакуумирования, запуска и объяснения режимов работы.</p>
+            </article>
+
+            <article class="feature-card tilt-card" data-aos="fade-up" data-aos-delay="120">
+              <div class="feature-card__icon"><i class="fa-solid fa-wallet"></i></div>
+              <h3>Прозрачная смета</h3>
+              <p>Заранее говорим, что входит в базовый пакет, а что считается отдельно.</p>
+            </article>
+
+            <article class="feature-card tilt-card" data-aos="fade-up" data-aos-delay="160">
+              <div class="feature-card__icon"><i class="fa-solid fa-volume-low"></i></div>
+              <h3>Тихие решения для спальни</h3>
+              <p>Помогаем выбрать модели с низким уровнем шума и мягким воздушным потоком.</p>
+            </article>
+
+            <article class="feature-card tilt-card" data-aos="fade-up" data-aos-delay="200">
+              <div class="feature-card__icon"><i class="fa-solid fa-bolt"></i></div>
+              <h3>Быстрый выезд</h3>
+              <p>Оперативно отвечаем на заявку, выезжаем на замер и помогаем не терять сезон.</p>
+            </article>
+
+            <article class="feature-card tilt-card" data-aos="fade-up" data-aos-delay="240">
+              <div class="feature-card__icon"><i class="fa-solid fa-headset"></i></div>
+              <h3>Поддержка после установки</h3>
+              <p>Консультируем по обслуживанию, чистке, настройкам и дальнейшему апгрейду оборудования.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section process" id="process" aria-labelledby="process-title">
+        <div class="container">
+          <div class="section-head" data-aos="fade-up">
+            <span class="section-kicker">Как всё происходит</span>
+            <h2 id="process-title">Понятный путь от заявки до прохлады в помещении</h2>
+            <p>Без хаоса и непонятных этапов. Пользователь сразу видит, что будет дальше и за что он платит.</p>
+          </div>
+
+          <div class="process-grid">
+            <article class="process-card" data-aos="fade-up">
+              <span class="process-card__step">01</span>
+              <h3>Короткий созвон</h3>
+              <p>Уточняем тип помещения, площадь, задачи, ожидания по тишине и желаемый бюджет.</p>
+            </article>
+            <article class="process-card" data-aos="fade-up" data-aos-delay="70">
+              <span class="process-card__step">02</span>
+              <h3>Подбор моделей</h3>
+              <p>Предлагаем несколько вариантов: оптимальный, выгодный и более премиальный.</p>
+            </article>
+            <article class="process-card" data-aos="fade-up" data-aos-delay="140">
+              <span class="process-card__step">03</span>
+              <h3>Согласование монтажа</h3>
+              <p>Фиксируем смету, дату установки, схему расположения блоков и длину трассы.</p>
+            </article>
+            <article class="process-card" data-aos="fade-up" data-aos-delay="210">
+              <span class="process-card__step">04</span>
+              <h3>Чистый запуск</h3>
+              <p>Устанавливаем оборудование, тестируем режимы и показываем, как им пользоваться.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section pricing" id="install" aria-labelledby="install-title">
+        <div class="container">
+          <div class="section-head" data-aos="fade-up">
+            <span class="section-kicker">Стоимость монтажа</span>
+            <h2 id="install-title">Прайс на установку кондиционеров</h2>
+            <p>Блок подготовлен под динамическую подгрузку карточек и удобное сравнение тарифов.</p>
+          </div>
+
+          <div class="pricing-grid" id="install-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section catalog" id="catalog" aria-labelledby="catalog-title">
+        <div class="container">
+          <div class="section-head" data-aos="fade-up">
+            <span class="section-kicker">Каталог оборудования</span>
+            <h2 id="catalog-title">Кондиционеры с фильтрацией по типу и поиском по модели</h2>
+            <p>Структура подготовлена под карточки товаров и логику e-commerce: категории, поиск и быстрый выбор.</p>
+          </div>
+
+          <div class="catalog-toolbar" data-aos="fade-up" data-aos-delay="80">
+            <div class="catalog__controls" role="tablist" aria-label="Категории каталога">
+              <button class="tab-btn is-active" type="button" role="tab" aria-selected="true" data-category="inverter">Инверторные</button>
+              <button class="tab-btn" type="button" role="tab" aria-selected="false" data-category="standard">On/Off</button>
+              <button class="tab-btn" type="button" role="tab" aria-selected="false" data-category="premium">Премиум</button>
+            </div>
+
+            <label class="catalog-search" for="catalog-search">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+              <input type="text" id="catalog-search" placeholder="Поиск по модели или функции" autocomplete="off" />
+            </label>
+          </div>
+
+          <div class="catalog-grid" id="catalog-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section showcase" aria-labelledby="showcase-title">
+        <div class="container showcase__grid">
+          <article class="showcase-card showcase-card--dark" data-aos="fade-up">
+            <span class="section-kicker">Почему это работает</span>
+            <h2 id="showcase-title">Сильный сайт помогает продавать услугу ещё до звонка</h2>
+            <p>Чище иерархия, заметнее CTA, лучше считываются преимущества, этапы и доверительные сигналы.</p>
+          </article>
+
+          <article class="showcase-card" data-aos="fade-up" data-aos-delay="120">
+            <div class="showcase-card__metric">
+              <strong>3</strong>
+              <span>действия, которые должен сделать клиент</span>
+            </div>
+            <ul class="showcase-card__list">
+              <li><i class="fa-solid fa-circle-check"></i> выбрать модель</li>
+              <li><i class="fa-solid fa-circle-check"></i> рассчитать монтаж</li>
+              <li><i class="fa-solid fa-circle-check"></i> оставить заявку</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section service-area" aria-labelledby="service-area-title">
+        <div class="container">
+          <div class="section-head" data-aos="fade-up">
+            <span class="section-kicker">Где работаем</span>
+            <h2 id="service-area-title">Выезд на объект по городу и ближайшим районам</h2>
+            <p>Этот блок удобно использовать для локального SEO и повышения доверия в коммерческих нишах.</p>
+          </div>
+
+          <div class="service-area__grid">
+            <article class="service-area__card" data-aos="fade-up">
+              <h3>Квартиры</h3>
+              <p>Устанавливаем сплит-системы в спальнях, гостиных, студиях и кухнях-гостиных.</p>
+            </article>
+            <article class="service-area__card" data-aos="fade-up" data-aos-delay="80">
+              <h3>Частные дома</h3>
+              <p>Подбираем решения с учётом этажности, остекления и индивидуальных сценариев использования.</p>
+            </article>
+            <article class="service-area__card" data-aos="fade-up" data-aos-delay="120">
+              <h3>Офисы и магазины</h3>
+              <p>Помогаем выбрать оборудование под длительную нагрузку и комфорт сотрудников или гостей.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+        <div class="container">
+          <div class="section-head" data-aos="fade-up">
+            <span class="section-kicker">Отзывы клиентов</span>
+            <h2 id="reviews-title">Блок доверия в современном формате</h2>
+            <p>Слайдер подготовлен под отзывы с аватарами, рейтингом и короткими историями клиентов.</p>
+          </div>
+
+          <div class="reviews-slider swiper" data-aos="fade-up" data-aos-delay="120">
+            <div class="swiper-wrapper" id="reviews-wrapper"></div>
+            <div class="reviews-slider__footer">
+              <div class="swiper-pagination"></div>
+              <div class="slider-nav">
+                <button class="slider-btn slider-btn--prev" type="button" aria-label="Предыдущий отзыв">
+                  <i class="fa-solid fa-arrow-left"></i>
+                </button>
+                <button class="slider-btn slider-btn--next" type="button" aria-label="Следующий отзыв">
+                  <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq" aria-labelledby="faq-title">
+        <div class="container faq__grid">
+          <div class="section-head" data-aos="fade-up">
+            <span class="section-kicker">FAQ</span>
+            <h2 id="faq-title">Частые вопросы клиентов</h2>
+            <p>Секция снимает базовые возражения ещё до звонка: стоимость, сроки, чистота работ и выбор мощности.</p>
+          </div>
+
+          <div class="faq-list" data-aos="fade-up" data-aos-delay="100">
+            <article class="faq-item is-open">
+              <button class="faq-item__trigger" type="button" aria-expanded="true">
+                <span>Что входит в базовый монтаж?</span>
+                <i class="fa-solid fa-plus"></i>
+              </button>
+              <div class="faq-item__content">
+                <p>Обычно это установка внутреннего и наружного блока, трасса до 3 метров, вакуумирование, подключение и запуск оборудования.</p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button class="faq-item__trigger" type="button" aria-expanded="false">
+                <span>Можно ли сначала получить подбор, а потом решить по монтажу?</span>
+                <i class="fa-solid fa-plus"></i>
+              </button>
+              <div class="faq-item__content">
+                <p>Да. Сначала подбираем модели и обсуждаем бюджет, а дату и формат монтажа согласовываем позже.</p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button class="faq-item__trigger" type="button" aria-expanded="false">
+                <span>Насколько шумно и грязно проходит установка?</span>
+                <i class="fa-solid fa-plus"></i>
+              </button>
+              <div class="faq-item__content">
+                <p>Работаем аккуратно: закрываем зону монтажа, используем пылесбор и по завершении убираем мусор.</p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button class="faq-item__trigger" type="button" aria-expanded="false">
+                <span>Как понять, какую мощность кондиционера выбрать?</span>
+                <i class="fa-solid fa-plus"></i>
+              </button>
+              <div class="faq-item__content">
+                <p>Только по площади выбирать нельзя. Мы учитываем окна, этаж, сторону света, технику и режим использования помещения.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cta" id="contact" aria-labelledby="cta-title">
+        <div class="container">
+          <div class="cta-card" data-aos="zoom-in">
+            <div class="cta-card__content">
+              <span class="section-kicker">Финальный CTA</span>
+              <h2 id="cta-title">Оставьте заявку — подберём кондиционер и рассчитаем монтаж</h2>
+              <p>Форма уже готова визуально. На следующем этапе можно подключить отправку в Telegram, почту, CRM или WhatsApp.</p>
+
+              <ul class="cta-card__features">
+                <li><i class="fa-solid fa-circle-check"></i> Бесплатная консультация</li>
+                <li><i class="fa-solid fa-circle-check"></i> Подбор под ваш бюджет</li>
+                <li><i class="fa-solid fa-circle-check"></i> Понятная смета без сюрпризов</li>
+              </ul>
+            </div>
+
+            <form class="lead-form" id="lead-form" novalidate>
+              <label for="lead-name">
+                <span>Ваше имя</span>
+              </label>
+              <input type="text" id="lead-name" name="name" placeholder="Например, Павел" required />
+
+              <label for="lead-phone">
+                <span>Телефон</span>
+              </label>
+              <input type="tel" id="lead-phone" name="phone" placeholder="+7 (900) 000-00-00" inputmode="tel" required />
+
+              <label for="lead-room">
+                <span>Площадь помещения</span>
+              </label>
+              <input type="text" id="lead-room" name="room" placeholder="Например, 27 м²" />
+
+              <label for="lead-comment">
+                <span>Комментарий</span>
+              </label>
+              <textarea id="lead-comment" name="comment" rows="4" placeholder="Например: спальня, солнечная сторона, нужен тихий кондиционер"></textarea>
+
+              <button type="submit" class="btn btn--primary">Получить расчёт</button>
+              <p class="lead-form__caption">Нажатие может показывать demo-уведомление. Реальную отправку подключим на этапе JS.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div>
+          <div class="logo logo--footer">
+            <span class="logo__icon" aria-hidden="true"><i class="fa-regular fa-snowflake"></i></span>
+            <span>
+              <span class="logo__text">Климатек</span>
+              <span class="logo__subtext">современный лендинг для климатической компании</span>
+            </span>
+          </div>
+          <p>Помогаем подобрать и установить кондиционер так, чтобы клиенту было спокойно на каждом этапе — от первой заявки до запуска оборудования.</p>
+        </div>
+
+        <div class="footer__meta">
+          <span>Телефон: <a href="tel:+79000000000">+7 (900) 000-00-00</a></span>
+          <span>E-mail: <a href="mailto:info@klimatek.ru">info@klimatek.ru</a></span>
+          <span>Telegram / WhatsApp: <a href="https://t.me/klimatek" target="_blank" rel="noopener noreferrer">@klimatek</a></span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="floating-dock" aria-label="Быстрые действия">
+      <a href="tel:+79000000000" aria-label="Позвонить"><i class="fa-solid fa-phone"></i></a>
+      <a href="#lead-form" aria-label="Оставить заявку"><i class="fa-solid fa-paper-plane"></i></a>
+      <a href="#top" aria-label="Наверх"><i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+      <i class="fa-solid fa-circle-check"></i>
+      <span>Заявка отправлена в demo-режиме. Подключите backend или CRM.</span>
+    </div>
+  </div>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Климатек",
+      "description": "Подбор, продажа и установка кондиционеров под ключ",
+      "telephone": "+7 (900) 000-00-00",
+      "email": "info@klimatek.ru",
+      "areaServed": "Россия",
+      "url": "https://example.com"
+    }
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

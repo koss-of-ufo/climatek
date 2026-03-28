@@ -1,0 +1,10 @@
+@layer tokens, base, layout, components, sections, responsive, interactions;
+
+@import url("./styles/01-tokens.css") layer(tokens);
+@import url("./styles/02-base.css") layer(base);
+@import url("./styles/03-layout.css") layer(layout);
+@import url("./styles/04-components.css") layer(components);
+@import url("./styles/05-sections.css") layer(sections);
+@import url("./styles/06-responsive.css") layer(responsive);
+
+@import url("./styles/07-interactions.css") layer(interactions);
